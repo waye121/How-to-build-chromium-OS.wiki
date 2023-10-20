@@ -38,19 +38,23 @@ Running rcos_sdk will generate the chroot directory in the root directory and wi
 When the SDK environment deployment is complete, running rcos_sdk again will enter the configuration and compilation mode:
 
 3.1 Setting:
-* export BOARD=amd64-generic
-* cros build-packages --board=${BOARD}
+```
+export BOARD=amd64-generic
+cros build-packages --board=${BOARD}
+```
 3.2 Start compilation:
-* cros build-image --board=${BOARD}
-
+```
+cros build-image --board=${BOARD}
+```
 ### As of now, the compilation on the server has not been completed, and the remaining tasks are pending completion.
 
 ========================================================
 Pending Tasks:
 ```
-Download the release-R114-15437.B branch and complete the compilation
-Configure kvm-qemu and run Chromium OS on the emulator
-Replace the Chromium OS kernel with version 5.15.111, recompile it, and ensure successful execution. Resolve any issues during startup
-Create a dev server for debugging Chromium OS
-Upgrade the local Chromium OS via the dev server
+1. Download the release-R114-15437.B branch and complete the compilation
+2. Configure kvm-qemu and run Chromium OS on the emulator
+3. Replace the Chromium OS kernel with version 5.15.111, recompile it, 
+and ensure successful execution. Resolve any issues during startup
+4. Create a dev server for debugging Chromium OS
+5. Upgrade the local Chromium OS via the dev server
 ```

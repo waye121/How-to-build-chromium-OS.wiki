@@ -34,11 +34,11 @@ Only the "Get the full code" section is needed.
 After setting up the environment variables for depot_tools, you can run the rcos_sdk command in the Chromium OS code directory.
 Running rcos_sdk will generate the chroot directory in the root directory and will take a long time to complete the SDK environment setup.
 When the SDK environment deployment is complete, running rcos_sdk again will enter the configuration and compilation mode:
-Run:
+
+## 3.1 Setting:
 export BOARD=amd64-generic
 cros build-packages --board=${BOARD}
-
-Start compilation:
+## 3.2 Start compilation:
 cros build-image --board=${BOARD}
 
 # As of now, the compilation on the server has not been completed, and the remaining tasks are pending completion.

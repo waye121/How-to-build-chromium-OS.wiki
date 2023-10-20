@@ -9,7 +9,7 @@ In China, scientific internet access is required to access Google and related or
 I use a VPN client: Surge Terminal, VPN provider: VPNSO.
 
 During the development process, I encountered that rcos_sdk does not support the arm64 environment, so I replaced the build server with:
-AMD Ryzen 3990X (X64) 64GB/200GB
+AMD Ryzen 3990X (X64) /64GB/200GB
 
 Since the server does not have scientific internet access, it needs to be set up.
 On this server, I use the VPN client: OpenVPN, VPN provider: StrongVPN.
@@ -18,8 +18,7 @@ On this server, I use the VPN client: OpenVPN, VPN provider: StrongVPN.
 The compilation toolset is depot_tools, and you can refer to the following configuration to set it up:
 ```
 https://commondatastorage.googleapis.com/chrome-infra-
-docs/flat/
-depot_tools/docs/html/depot_tools_tutorial.html#_setting_up
+docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up
 ```
 During the creation process, the following error may occur:
 File "/home/ubuntu/chromiumos/.repo/repo/main.py", line 81

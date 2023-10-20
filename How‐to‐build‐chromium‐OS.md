@@ -44,8 +44,9 @@ When the SDK environment deployment is complete, running rcos_sdk again will ent
 * cros build-image --board=${BOARD}
 
 ### As of now, the compilation on the server has not been completed, and the remaining tasks are pending completion.
-Pending Tasks:
+
 ========================================================
+Pending Tasks:
 
 Download the release-R114-15437.B branch and complete the compilation
 Configure kvm-qemu and run Chromium OS on the emulator

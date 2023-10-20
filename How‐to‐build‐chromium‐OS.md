@@ -32,7 +32,7 @@ Refer to the following:
 * https://www.chromium.org/chromium-os/quick-start-guide/
 Only the "Get the full code" section is needed.
 
-# 3. Start Compilation:
+### 3. Start Compilation:
 After setting up the environment variables for depot_tools, you can run the rcos_sdk command in the Chromium OS code directory.
 Running rcos_sdk will generate the chroot directory in the root directory and will take a long time to complete the SDK environment setup.
 When the SDK environment deployment is complete, running rcos_sdk again will enter the configuration and compilation mode:

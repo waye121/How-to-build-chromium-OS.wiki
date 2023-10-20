@@ -16,8 +16,10 @@ On this server, I use the VPN client: OpenVPN, VPN provider: StrongVPN.
 
 # 1. Create a Compilation Environment.
 The compilation toolset is depot_tools, and you can refer to the following configuration to set it up:
-* https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up
-* During the creation process, the following error may occur:
+
+https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up
+
+During the creation process, the following error may occur:
 File "/home/ubuntu/chromiumos/.repo/repo/main.py", line 81
 file=sys.stderr,
 ^
@@ -45,8 +47,8 @@ When the SDK environment deployment is complete, running rcos_sdk again will ent
 Pending Tasks:
 ========================================================
 
-1. Download the release-R114-15437.B branch and complete the compilation.
-2. Configure kvm-qemu and run Chromium OS on the emulator.
-3. Replace the Chromium OS kernel with version 5.15.111, recompile it, and ensure successful execution. Resolve any issues during startup.
-4. Create a dev server for debugging Chromium OS.
-5. Upgrade the local Chromium OS via the dev server.
+* Download the release-R114-15437.B branch and complete the compilation.
+* Configure kvm-qemu and run Chromium OS on the emulator.
+* Replace the Chromium OS kernel with version 5.15.111, recompile it, and ensure successful execution. Resolve any issues during startup.
+* Create a dev server for debugging Chromium OS.
+* Upgrade the local Chromium OS via the dev server.

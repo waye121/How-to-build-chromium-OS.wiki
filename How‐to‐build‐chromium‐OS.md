@@ -17,13 +17,12 @@ On this server, I use the VPN client: OpenVPN, VPN provider: StrongVPN.
 # 1. Create a Compilation Environment.
 The compilation toolset is depot_tools, and you can refer to the following configuration to set it up,
 * https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up
-`
-During the creation process, the following error may occur:
-File "/home/ubuntu/chromiumos/.repo/repo/main.py", line 81
+
+* During the creation process, the following error may occur:
+`File "/home/ubuntu/chromiumos/.repo/repo/main.py", line 81
 file=sys.stderr,
 ^
-SyntaxError: invalid syntax
-`
+SyntaxError: invalid syntax`
 The reason for the error is that the Python version and the repo version do not match.
 It should be noted that repo must be manually configured with a version, and ensure that the Python version is greater than 3.6.
 

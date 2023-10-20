@@ -49,7 +49,7 @@ cros build-packages --board=${BOARD}
 ```
 cros build-image --board=${BOARD}
 ```
-*** As of now, the compilation on the server has not been completed, and the remaining tasks are pending completion.
+/As of now, the compilation on the server has not been completed, and the remaining tasks are pending completion./
 
 ==============================================================
 

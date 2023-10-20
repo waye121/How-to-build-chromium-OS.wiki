@@ -1,6 +1,6 @@
 Welcome to the How-to-build-chromium-OS wiki!
 
-0. Development Environment Setup
+## 0. Development Environment Setup
 My development environment:
 Terminal: MacBook Air M2 (Arm64) 16GB/1TB,
 Build server: Ubuntu 22.04 Arm 64 running on Parallels Desktop 17 for Mac,

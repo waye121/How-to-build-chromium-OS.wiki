@@ -36,10 +36,10 @@ Running rcos_sdk will generate the chroot directory in the root directory and wi
 When the SDK environment deployment is complete, running rcos_sdk again will enter the configuration and compilation mode:
 
 ## 3.1 Setting:
-export BOARD=amd64-generic
-cros build-packages --board=${BOARD}
+* export BOARD=amd64-generic
+* cros build-packages --board=${BOARD}
 ## 3.2 Start compilation:
-cros build-image --board=${BOARD}
+* cros build-image --board=${BOARD}
 
 # As of now, the compilation on the server has not been completed, and the remaining tasks are pending completion.
 Pending Tasks:

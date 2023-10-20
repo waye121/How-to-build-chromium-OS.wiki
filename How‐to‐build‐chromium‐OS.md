@@ -47,8 +47,8 @@ When the SDK environment deployment is complete, running rcos_sdk again will ent
 Pending Tasks:
 ========================================================
 
-Download the release-R114-15437.B branch and complete the compilation.
-Configure kvm-qemu and run Chromium OS on the emulator.
-Replace the Chromium OS kernel with version 5.15.111, recompile it, and ensure successful execution. Resolve any issues during startup.
-Create a dev server for debugging Chromium OS.
-Upgrade the local Chromium OS via the dev server.
+_Download the release-R114-15437.B branch and complete the compilation._
+_Configure kvm-qemu and run Chromium OS on the emulator._
+_Replace the Chromium OS kernel with version 5.15.111, recompile it, and ensure successful execution. Resolve any issues during startup._
+_Create a dev server for debugging Chromium OS._
+_Upgrade the local Chromium OS via the dev server._
